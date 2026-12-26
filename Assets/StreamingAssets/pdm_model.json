@@ -1,0 +1,16 @@
+{
+  "intercept": -2.36719,
+  "coef_vibration": 2.63846,
+  "coef_trend": 6.05149,
+  "coef_temp_rise": 0.0,
+  "nbm_vib_intercept": 0.69879,
+  "nbm_vib_per_rpm": 0.0901,
+  "nbm_temp_intercept": 13.0919,
+  "nbm_temp_per_pu": 42.5538,
+  "horizon_hours": 6.0,
+  "accuracy": 0.9206,
+  "precision": 1.0,
+  "recall": 0.5567,
+  "samples": 14316,
+  "trained_by": "train_pdm_model.py (NBM + logistic regression, 60 episodes, 2026-12-02)"
+}
